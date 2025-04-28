@@ -7,3 +7,9 @@ Andys Einkaufsliste ist eine einfache App die Dir beim Erstellen einer Einkaufsl
 * Gehe einkaufen und streiche Artikel aus Deiner Einkaufsliste, indem Du den Button **Einkaufen gehen** wählst.
 
 [Datenschutzrichtlinie](Datenschutzrichtlinie)
+
+# Schiri
+
+* Schiri ist eine einfache App damit du Schiedsrichter spielen kannst
+
+[Schiri_Datenschutzrichtlinie](Schiri_Datenschutzrichtlinie)
