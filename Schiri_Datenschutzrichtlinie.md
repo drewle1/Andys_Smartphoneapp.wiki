@@ -1,2 +1,2 @@
 # Datenschutzerklärung
-In der App "Schire" werden keine Daten erhoben oder geteilt.
+In der App "Schiri" werden keine Daten erhoben oder geteilt.
